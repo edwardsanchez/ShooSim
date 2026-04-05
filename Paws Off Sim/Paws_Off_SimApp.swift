@@ -9,9 +9,11 @@ import SwiftUI
 
 @main
 struct Paws_Off_SimApp: App {
+    @NSApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
+
     var body: some Scene {
-        WindowGroup {
-            ContentView()
+        Settings {
+            EmptyView()
         }
     }
 }
