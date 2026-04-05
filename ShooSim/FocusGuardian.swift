@@ -1,6 +1,6 @@
 //
 //  FocusGuardian.swift
-//  Paws Off Sim
+//  ShooSim
 //
 //  Created by Edward Sanchez on 4/5/26.
 //

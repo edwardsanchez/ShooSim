@@ -1,6 +1,6 @@
 //
 //  StatusItemController.swift
-//  Paws Off Sim
+//  ShooSim
 //
 //  Created by Edward Sanchez on 4/5/26.
 //
@@ -19,7 +19,7 @@ final class StatusItemController: NSObject, NSMenuDelegate {
 
         menu.delegate = self
         statusItem.menu = menu
-        statusItem.button?.toolTip = "Paws Off Sim"
+        statusItem.button?.toolTip = "ShooSim"
         updateStatusItemAppearance()
     }
 
@@ -97,7 +97,7 @@ final class StatusItemController: NSObject, NSMenuDelegate {
         menu.addItem(.separator())
 
         let quitItem = NSMenuItem(
-            title: "Quit Paws Off Sim",
+            title: "Quit ShooSim",
             action: #selector(quitApplication(_:)),
             keyEquivalent: "q"
         )
@@ -109,7 +109,7 @@ final class StatusItemController: NSObject, NSMenuDelegate {
         let symbolName = focusGuardian.statusSymbolName
         statusItem.button?.image = NSImage(
             systemSymbolName: symbolName,
-            accessibilityDescription: "Paws Off Sim"
+            accessibilityDescription: "ShooSim"
         )
     }
 }

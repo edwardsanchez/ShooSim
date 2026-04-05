@@ -1,6 +1,6 @@
 //
-//  Paws_Off_SimApp.swift
-//  Paws Off Sim
+//  ShooSimApp.swift
+//  ShooSim
 //
 //  Created by Edward Sanchez on 4/5/26.
 //
@@ -8,7 +8,7 @@
 import SwiftUI
 
 @main
-struct Paws_Off_SimApp: App {
+struct ShooSimApp: App {
     @NSApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
 
     var body: some Scene {
